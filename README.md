@@ -21,10 +21,10 @@ window.
 
 ### Key bindings
 
-- `prefix + C-m + a` - toggle monitor-activity
-- `prefix + C-m + b` - toggle monitor-bell
-- `prefix + C-m + s` - toggle monitor-silence (between off and N seconds)
-- `prefix + C-m + t` - toggle both monitor-activity and monitor-silence (to switch back and forth between the two)
+- `prefix + C-t + a` - toggle monitor-activity
+- `prefix + C-t + b` - toggle monitor-bell
+- `prefix + C-t + s` - toggle monitor-silence (between off and N seconds)
+- `prefix + C-t + t` - toggle both monitor-activity and monitor-silence (to switch back and forth between the two)
 
 ### Installation with [Tmux Plugin Manager](https://github.com/tmux-plugins/tpm) (recommended)
 
